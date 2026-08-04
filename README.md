@@ -8,13 +8,18 @@
 ---
 
 ### 🔭 What I'm working on
-- Building small web projects to practice real-world skills
+- - 💻 **Backend Developer** specializing in PHP and Laravel.
+  -  - Building small web projects to practice real-world skills
 - Learning Git & GitHub workflows properly
-- Exploring both front-end (HTML, CSS, JS) and back-end fundamentals
+- Exploring both back-end and front-end fundamentals
 
-### 🌱 Currently learning
-- Web Development (HTML, CSS, JavaScript)
-- Version Control with Git
+- 🗄️ Experienced in database management using SQL Server and MySQL.
+- 🚀 Passionate about building robust web applications and clean backend architecture.
+
+🛠️ Tech Stack & Tools
+- **Languages & Frameworks:**  HTML, CSS, JavaScript, TypeScript, Bootstrap, PHP, Laravel, C++, C#.
+- **Databases:** MySQL, SQL Server
+- **Version Control:** Git, GitHub
 
 ### 🛠️ Tech I've worked with
 
