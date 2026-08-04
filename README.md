@@ -37,7 +37,3 @@ Check out the pinned repositories below for examples of my work.
 - LinkedIn: https://www.linkedin.com/in/muhammed-abdo-80b191364/
 
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Muhammed-abdo-host&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
-</p>
