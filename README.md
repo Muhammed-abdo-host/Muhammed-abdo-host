@@ -15,7 +15,7 @@
 - - 🗄️ Experienced in database management using SQL Server and MySQL.
 
 🛠️ Tech Stack & Tools
-- **Languages & Frameworks:**  HTML, CSS, JavaScript, TypeScript, Bootstrap, PHP, Laravel, C++, C#.
+- **Languages & Frameworks:**  HTML, CSS, JavaScript, TypeScript, Bootstrap, PHP, Laravel, C++, C#, Python.
 - **Databases:** MySQL, SQL Server
 - **Version Control:** Git, GitHub
 
