@@ -39,5 +39,5 @@ Check out the pinned repositories below for examples of my work.
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Muhammed-abdo-host&show_icons=true&theme=default" alt="Muhammed's GitHub Stats" />
+  <img src="https://komarev.com/ghpvc/?username=Muhammed-abdo-host&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
 </p>
