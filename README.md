@@ -9,12 +9,10 @@
 
 ### 🔭 What I'm working on
 - - 💻 **Backend Developer** specializing in PHP and Laravel.
-  -  - Building small web projects to practice real-world skills
-- Learning Git & GitHub workflows properly
-- Exploring both back-end and front-end fundamentals
-
-- 🗄️ Experienced in database management using SQL Server and MySQL.
-- 🚀 Passionate about building robust web applications and clean backend architecture.
+- - 🚀 Passionate about building robust web applications and clean backend architecture.
+- - Learning Git & GitHub workflows properly
+- - Exploring both back-end and front-end fundamentals
+- - 🗄️ Experienced in database management using SQL Server and MySQL.
 
 🛠️ Tech Stack & Tools
 - **Languages & Frameworks:**  HTML, CSS, JavaScript, TypeScript, Bootstrap, PHP, Laravel, C++, C#.
