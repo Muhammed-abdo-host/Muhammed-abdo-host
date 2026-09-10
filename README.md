@@ -34,6 +34,6 @@ Check out the pinned repositories below for examples of my work.
 
 ### 📫 How to reach me
 - Email: Kadwerrrrr@gmail.com
-- LinkedIn: https://www.linkedin.com/in/muhammed-abdo-80b191364/
+- LinkedIn: https://www.linkedin.com/in/ MUhammed-abdoo
 
 ---
