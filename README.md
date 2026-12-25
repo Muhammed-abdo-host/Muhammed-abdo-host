@@ -35,14 +35,6 @@ I enjoy turning requirements into clear backend workflows, database-driven featu
 
 </details>
 
-## 📡 Say hello
-
-If you're interested in backend development, internships, or junior opportunities, I'd love to hear from you on [LinkedIn](https://www.linkedin.com/in/muhammed-abdoo) or by [email](mailto:Kadwerrrrr@gmail.com).
-
-<p align="center"><img src="assets/say-hello.svg" alt="Thanks for stopping by" width="100%" /></p>
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=Muhammed-abdo-host&label=profile%20views&color=8b5cf6&style=for-the-badge" alt="Profile views" /></p>
-
 ## 🛰️ Featured Projects
 
 <p align="center"><img src="assets/featured-projects.svg" alt="Featured backend projects" width="100%" /></p>
@@ -66,10 +58,14 @@ If you're interested in backend development, internships, or junior opportunitie
 
 ## 🔭 GitHub Observatory
 
-<p align="center"><img src="assets/contribution-galaxy.svg/contribution-galaxy.svg" alt="GitHub contribution galaxy" width="100%" /></p>
+<p align="center"><img src="assets/contribution-galaxy.svg" alt="GitHub contribution galaxy" width="100%" /></p>
 
-## 📡 Contact
+## 📡 Say hello
 
-For backend development, internships, or junior opportunities, connect with me on [LinkedIn](https://www.linkedin.com/in/muhammed-abdoo) or email me at [Kadwerrrrr@gmail.com](mailto:Kadwerrrrr@gmail.com).
+If you're interested in backend development, internships, or junior opportunities, I'd love to hear from you on [LinkedIn](https://www.linkedin.com/in/muhammed-abdoo) or by [email](mailto:Kadwerrrrr@gmail.com).
+
+<p align="center"><img src="assets/say-hello.svg" alt="Thanks for stopping by" width="100%" /></p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Muhammed-abdo-host&label=profile%20views&color=8b5cf6&style=for-the-badge" alt="Profile views" /></p>
 
 <p align="center"><img src="assets/footer.svg" alt="Thanks for visiting" width="100%" /></p>
