@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
-<title id="title">Thanks for stopping by</title><desc id="desc">A calm purple space banner for Muhammed Abdo Reda's GitHub profile.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#120d2b"/><stop offset=".55" stop-color="#2b1459"/><stop offset="1" stop-color="#101b45"/></linearGradient><radialGradient id="nebula"><stop stop-color="#a855f7" stop-opacity=".38"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="1000" height="300" rx="18" fill="url(#bg)"/><ellipse cx="700" cy="95" rx="300" ry="150" fill="url(#nebula)"/>
-<g fill="#fff"><circle cx="70" cy="62" r="1.5"/><circle cx="145" cy="214" r="1"/><circle cx="240" cy="45" r="1.2"/><circle cx="355" cy="235" r="1.1"/><circle cx="500" cy="70" r="1.4"/><circle cx="820" cy="48" r="1.2"/><circle cx="915" cy="150" r="1.5"/><circle cx="760" cy="245" r="1"/><circle cx="940" cy="260" r="1.1"/></g>
-<g fill="#fef3c7"><path d="M185 88l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M835 90l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M735 178l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
-<path d="M0 250 Q260 160 520 226 T1000 205" fill="none" stroke="#d8b4fe" stroke-width="2" opacity=".85" filter="url(#glow)"/><path d="M0 254 Q260 164 520 230 T1000 209" fill="none" stroke="#8b5cf6" stroke-width="18" opacity=".16"/>
-<text x="500" y="105" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="5">THANKS FOR STOPPING BY</text><text x="500" y="140" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="15">open to backend opportunities · keep building</text>
-</svg>

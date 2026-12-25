@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 170" role="img">
-  <rect width="580" height="170" rx="18" fill="#111827" stroke="#38bdf8"/>
-  <text x="28" y="52" fill="#f8fafc" font-family="Arial, sans-serif" font-size="27" font-weight="700">Mutab3</text>
-  <text x="28" y="83" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="16">Internal IT &amp; maintenance ticketing</text>
-  <text x="28" y="120" fill="#7dd3fc" font-family="monospace" font-size="14">PHP · Laravel · MySQL · Sanctum</text>
-  <text x="28" y="145" fill="#94a3b8" font-family="monospace" font-size="13">roles · workflow · audit history · tests</text>
-</svg>
