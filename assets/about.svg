@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" role="img">
-  <rect width="1200" height="210" rx="18" fill="#0f172a"/>
-  <rect x="24" y="24" width="1152" height="162" rx="12" fill="#111827" stroke="#334155"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img">
+  <rect width="1200" height="250" rx="18" fill="#0f172a"/>
+  <rect x="24" y="24" width="1152" height="202" rx="12" fill="#111827" stroke="#334155"/>
   <circle cx="54" cy="54" r="7" fill="#f87171"/><circle cx="78" cy="54" r="7" fill="#fbbf24"/><circle cx="102" cy="54" r="7" fill="#4ade80"/>
-  <text x="44" y="98" fill="#38bdf8" font-family="monospace" font-size="18">$ whoami</text>
-  <text x="44" y="128" fill="#e2e8f0" font-family="monospace" font-size="18">Computer Science student focused on backend development.</text>
-  <text x="44" y="157" fill="#94a3b8" font-family="monospace" font-size="16">PHP · Laravel · Node.js · REST APIs · MySQL · MongoDB · Git</text>
+  <text x="44" y="94" fill="#38bdf8" font-family="monospace" font-size="18">$ whoami</text>
+  <text x="44" y="123" fill="#e2e8f0" font-family="monospace" font-size="17">Muhammed Abdo Reda · Computer Science Student</text>
+  <text x="44" y="153" fill="#38bdf8" font-family="monospace" font-size="18">$ focus --current</text>
+  <text x="44" y="182" fill="#e2e8f0" font-family="monospace" font-size="17">Backend development with PHP, Laravel, Node.js, and REST APIs</text>
+  <text x="44" y="212" fill="#94a3b8" font-family="monospace" font-size="16">MySQL · MongoDB · Authentication · Authorization · Git</text>
+  <rect x="1120" y="174" width="10" height="22" fill="#67e8f9"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
 </svg>
