@@ -77,9 +77,9 @@ I enjoy turning requirements into clear backend workflows, database-driven featu
 
 <p align="center">
   <a href="https://github.com/Muhammed-abdo-host?tab=repositories"><picture><source media="(min-width: 801px)" srcset="assets/blank.svg"><img src="assets/projects-small.svg" width="100%" alt="Three featured projects: Mutab3, Bonyaan, and Cinefy."></picture></a>
-  <a href="https://github.com/Muhammed-abdo-host/Mutab3"><picture><source media="(max-width: 800px)" srcset="assets/blank.svg"><img src="assets/projects/mutab3.svg" width="49%" alt="Mutab3, an IT and maintenance ticketing project with role-based workflows, audit history, and a Sanctum API."></picture></a>
-  <a href="https://github.com/Muhammed-abdo-host/Bonyaan_System"><picture><source media="(max-width: 800px)" srcset="assets/blank.svg"><img src="assets/projects/bonyaan_system.svg" width="49%" alt="Bonyaan, a construction management platform with a client portal, estimator, and site tracking."></picture></a>
-  <a href="https://github.com/Muhammed-abdo-host/Cinefy"><picture><source media="(max-width: 800px)" srcset="assets/blank.svg"><img src="assets/projects/cinefy.svg" width="49%" alt="Cinefy, a movie journal and catalog with search, ratings, favorites, discussions, and a REST API."></picture></a>
+  <a href="https://github.com/Muhammed-abdo-host/Mutab3"><picture><source media="(max-width: 800px)" srcset="assets/blank.svg"><img src="assets/projects/mutab3.svg" width="32.5%" alt="Mutab3, an IT and maintenance ticketing project with role-based workflows, audit history, and a Sanctum API."></picture></a>
+  <a href="https://github.com/Muhammed-abdo-host/Bonyaan_System"><picture><source media="(max-width: 800px)" srcset="assets/blank.svg"><img src="assets/projects/bonyaan_system.svg" width="32.5%" alt="Bonyaan, a construction management platform with a client portal, estimator, and site tracking."></picture></a>
+  <a href="https://github.com/Muhammed-abdo-host/Cinefy"><picture><source media="(max-width: 800px)" srcset="assets/blank.svg"><img src="assets/projects/cinefy.svg" width="32.5%" alt="Cinefy, a movie journal and catalog with search, ratings, favorites, discussions, and a REST API."></picture></a>
 </p>
 
 <details>
