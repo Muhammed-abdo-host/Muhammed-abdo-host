@@ -5,9 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Muhammed-abdo-host">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/muhammed-abdoo">LinkedIn</a> ·
-  <a href="mailto:Kadwerrrrr@gmail.com">Email</a>
+  <a href="https://github.com/Muhammed-abdo-host"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/muhammed-abdoo"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:Kadwerrrrr@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:Kadwerrrrr@gmail.com?subject=Hello%20Muhammed"><img src="https://img.shields.io/badge/SAY%20HELLO-22C55E?style=for-the-badge&logo=handshake&logoColor=white" alt="Say hello" /></a>
 </p>
 
 I'm a Computer Science student focused on backend development. I build practical web applications with PHP, Laravel, Node.js, REST APIs, and databases.
