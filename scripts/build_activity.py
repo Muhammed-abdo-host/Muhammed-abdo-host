@@ -1,29 +1,67 @@
 from datetime import date, timedelta
+import json
+import math
+import os
 from pathlib import Path
-import re
 from urllib.request import Request, urlopen
 
 
-USERNAME = "Muhammed-abdo-host"
+USERNAME = os.environ.get("PROFILE_LOGIN", "Muhammed-abdo-host")
 OUTPUT = Path("assets/contribution-galaxy.svg")
+QUERY = """
+query($login: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $login) {
+    contributionsCollection(from: $from, to: $to) {
+      contributionCalendar {
+        weeks {
+          contributionDays { contributionCount }
+        }
+      }
+    }
+  }
+}
+"""
 
 
 def fetch_contributions():
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GITHUB_TOKEN is required to refresh contribution data")
+
     end = date.today()
-    start = end - timedelta(days=365)
-    url = f"https://github.com/users/{USERNAME}/contributions?from={start}&to={end}"
-    request = Request(url, headers={"User-Agent": "github-profile-action"})
+    start = end - timedelta(days=364)
+    payload = json.dumps({
+        "query": QUERY,
+        "variables": {
+            "login": USERNAME,
+            "from": f"{start}T00:00:00Z",
+            "to": f"{end}T23:59:59Z",
+        },
+    }).encode("utf-8")
+    request = Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "github-profile-action",
+        },
+    )
     with urlopen(request, timeout=30) as response:
-        return response.read().decode("utf-8")
+        result = json.load(response)
 
+    if result.get("errors"):
+        raise RuntimeError(f"GitHub GraphQL request failed: {result['errors']}")
+    user = result.get("data", {}).get("user")
+    if user is None:
+        raise RuntimeError(f"GitHub user {USERNAME!r} was not found")
 
-def build_points(source):
-    matches = re.findall(r'data-count="(\d+)"', source)
-    if not matches:
-        raise RuntimeError("GitHub contributions page contained no daily contribution counts")
-    counts = [int(value) for value in matches[-365:]]
-    counts.extend([0] * (365 - len(counts)))
-    return counts
+    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"]
+    counts = [day["contributionCount"] for week in weeks for day in week["contributionDays"]]
+    if not counts:
+        raise RuntimeError("GitHub returned no daily contribution counts")
+    counts = counts[-365:]
+    return counts + [0] * (365 - len(counts))
 
 
 def render(counts):
@@ -32,8 +70,8 @@ def render(counts):
     for index, count in enumerate(counts):
         angle = index * 0.34
         radius = 18 + index * 0.32
-        center_x = 600 + radius * __import__("math").cos(angle)
-        center_y = 170 + radius * __import__("math").sin(angle)
+        center_x = 600 + radius * math.cos(angle)
+        center_y = 170 + radius * math.sin(angle)
         color = "#1e293b" if count == 0 else "#0e7490" if count < 3 else "#06b6d4" if count < 7 else "#67e8f9"
         points.append(f'<circle cx="{center_x:.1f}" cy="{center_y:.1f}" r="{1.8 + min(count, 8) * .15:.1f}" fill="{color}"/>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img">
@@ -48,4 +86,4 @@ def render(counts):
 </svg>'''
 
 
-OUTPUT.write_text(render(build_points(fetch_contributions())), encoding="utf-8")
+OUTPUT.write_text(render(fetch_contributions()), encoding="utf-8")
