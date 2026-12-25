@@ -29,6 +29,9 @@ jobs:
 
       - name: Redraw contribution galaxy
         run: python scripts/build_activity.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
 
       - name: Commit if anything changed
         run: |
