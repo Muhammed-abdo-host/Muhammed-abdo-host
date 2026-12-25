@@ -28,37 +28,14 @@ My current work focuses on authentication, authorization, database-driven applic
 
 ## Tech Stack
 
-<details open>
-<summary><strong>Backend and APIs</strong></summary>
+<p align="center">
+  <img src="assets/tech-stack.svg" alt="Static technology stack" width="100%" />
+</p>
 
-- PHP
-- Laravel
-- Node.js
-- Express.js
-- REST APIs
-
-</details>
-
-<details open>
-<summary><strong>Databases</strong></summary>
-
-- MySQL
-- SQL
-- MongoDB
-
-</details>
-
-<details>
-<summary><strong>Languages and Tools</strong></summary>
-
-- JavaScript
-- C++
-- HTML
-- CSS
-- Git
-- GitHub
-
-</details>
+**Backend:** PHP · Laravel · Node.js · Express.js · REST APIs  
+**Databases:** MySQL · SQL · MongoDB  
+**Languages:** JavaScript · C++ · HTML · CSS  
+**Tools:** Git · GitHub
 
 ## Featured Projects
 
@@ -69,13 +46,6 @@ My current work focuses on authentication, authorization, database-driven applic
 
 <p align="center">
   <a href="https://github.com/Muhammed-abdo-host/Cinefy"><img src="assets/project-cinefy.svg" alt="Cinefy project" width="49%" /></a>
-</p>
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Muhammed-abdo-host&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammed-abdo-host&layout=compact&hide_border=true&theme=transparent" alt="Top languages" height="165" />
 </p>
 
 ## Currently Improving
