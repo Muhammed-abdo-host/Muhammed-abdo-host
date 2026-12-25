@@ -29,7 +29,7 @@ My current work focuses on authentication, authorization, database-driven applic
 ## Tech Stack
 
 <p align="center">
-  <img src="assets/tech-stack.svg" alt="Static technology stack" width="100%" />
+  <img src="assets/tech-universe.svg" alt="Backend technology universe" width="100%" />
 </p>
 
 **Backend:** PHP · Laravel · Node.js · Express.js · REST APIs  
@@ -40,12 +40,7 @@ My current work focuses on authentication, authorization, database-driven applic
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Muhammed-abdo-host/Mutab3"><img src="assets/project-mutab3.svg" alt="Mutab3 project" width="49%" /></a>
-  <a href="https://github.com/Muhammed-abdo-host/Bonyaan_System"><img src="assets/project-bonyaan.svg" alt="Bonyaan project" width="49%" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Muhammed-abdo-host/Cinefy"><img src="assets/project-cinefy.svg" alt="Cinefy project" width="49%" /></a>
+  <img src="assets/featured-projects.svg" alt="Featured backend projects" width="100%" />
 </p>
 
 ## Currently Improving
@@ -55,6 +50,12 @@ My current work focuses on authentication, authorization, database-driven applic
 - Authentication and authorization
 - SQL and database design
 - Clean and maintainable code
+
+## GitHub Activity
+
+<p align="center">
+  <img src="assets/contribution-galaxy.svg" alt="GitHub contribution galaxy" width="100%" />
+</p>
 
 ## Contact
 
