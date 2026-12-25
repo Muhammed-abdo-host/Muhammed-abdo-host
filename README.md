@@ -1,6 +1,6 @@
 # Muhammed Abdo Reda
 
-<p align="center"><img src="assets/hero-animated.svg" alt="Muhammed Abdo Reda - Backend Developer" width="100%" /></p>
+<p align="center"><img src="assets/hero-final.svg" alt="Muhammed Abdo Reda - Backend Developer" width="100%" /></p>
 
 <p align="center">
   <a href="https://github.com/Muhammed-abdo-host"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
