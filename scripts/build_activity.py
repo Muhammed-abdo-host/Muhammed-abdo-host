@@ -19,6 +19,8 @@ def fetch_contributions():
 
 def build_points(source):
     matches = re.findall(r'data-count="(\d+)"', source)
+    if not matches:
+        raise RuntimeError("GitHub contributions page contained no daily contribution counts")
     counts = [int(value) for value in matches[-365:]]
     counts.extend([0] * (365 - len(counts)))
     return counts
