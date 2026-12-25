@@ -1,40 +1,95 @@
-<h1 align="center">Hi 👋, I'm Muhammed Abdo</h1>
-<h3 align="center">Computer Science Student | Aspiring Web Developer</h3>
+# Muhammed Abdo Reda
 
 <p align="center">
-  I'm a CS student passionate about building things for the web. Currently learning and sharpening my skills in front-end and back-end development, and documenting my journey through hands-on projects.
+  <img src="assets/hero.svg" alt="Muhammed Abdo Reda - Backend Developer" width="100%" />
 </p>
 
----
-
-### 🔭 What I'm working on
-- - 💻 **Backend Developer** specializing in PHP and Laravel.
-- - 🚀 Passionate about building robust web applications and clean backend architecture.
-- - Learning Git & GitHub workflows properly
-- - Exploring both back-end and front-end fundamentals
-- - 🗄️ Experienced in database management using SQL Server and MySQL.
-
-🛠️ Tech Stack & Tools
-- **Languages & Frameworks:**  HTML, CSS, JavaScript, TypeScript, Bootstrap, PHP, Laravel, C++, C#, Python.
-- **Databases:** MySQL, SQL Server
-- **Version Control:** Git, GitHub
-
-### 🛠️ Tech I've worked with
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<p align="center">
+  <a href="https://github.com/Muhammed-abdo-host">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/muhammed-abdoo">LinkedIn</a> ·
+  <a href="mailto:Kadwerrrrr@gmail.com">Email</a>
 </p>
 
-### 📌 Pinned Projects
-Check out the pinned repositories below for examples of my work.
+I'm a Computer Science student focused on backend development. I build practical web applications with PHP, Laravel, Node.js, REST APIs, and databases.
 
-### 📫 How to reach me
-- Email: Kadwerrrrr@gmail.com
-- LinkedIn: www.linkedin.com/in/muhammed-abdoo
+My current work focuses on authentication, authorization, database-driven applications, API design, and maintainable backend code.
 
+## About Me
 
----
+<p align="center">
+  <img src="assets/about.svg" alt="About Muhammed Abdo Reda" width="100%" />
+</p>
+
+## Career Focus
+
+<p align="center">
+  <img src="assets/focus.svg" alt="Backend development focus" width="100%" />
+</p>
+
+## Tech Stack
+
+<details open>
+<summary><strong>Backend and APIs</strong></summary>
+
+- PHP
+- Laravel
+- Node.js
+- Express.js
+- REST APIs
+
+</details>
+
+<details open>
+<summary><strong>Databases</strong></summary>
+
+- MySQL
+- SQL
+- MongoDB
+
+</details>
+
+<details>
+<summary><strong>Languages and Tools</strong></summary>
+
+- JavaScript
+- C++
+- HTML
+- CSS
+- Git
+- GitHub
+
+</details>
+
+## Featured Projects
+
+<p align="center">
+  <a href="https://github.com/Muhammed-abdo-host/Mutab3"><img src="assets/project-mutab3.svg" alt="Mutab3 project" width="49%" /></a>
+  <a href="https://github.com/Muhammed-abdo-host/Bonyaan_System"><img src="assets/project-bonyaan.svg" alt="Bonyaan project" width="49%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Muhammed-abdo-host/Cinefy"><img src="assets/project-cinefy.svg" alt="Cinefy project" width="49%" /></a>
+</p>
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Muhammed-abdo-host&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammed-abdo-host&layout=compact&hide_border=true&theme=transparent" alt="Top languages" height="165" />
+</p>
+
+## Currently Improving
+
+- Backend application architecture
+- RESTful API design
+- Authentication and authorization
+- SQL and database design
+- Clean and maintainable code
+
+## Contact
+
+If you would like to connect about backend development, internships, or junior opportunities, feel free to reach out through [LinkedIn](https://www.linkedin.com/in/muhammed-abdoo) or [email](mailto:Kadwerrrrr@gmail.com).
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Thanks for visiting" width="100%" />
+</p>

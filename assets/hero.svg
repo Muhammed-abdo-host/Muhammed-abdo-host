@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="24" fill="url(#bg)"/>
+  <circle cx="1020" cy="38" r="120" fill="#38bdf8" opacity=".08"/>
+  <circle cx="1110" cy="210" r="170" fill="#a78bfa" opacity=".08"/>
+  <path d="M72 193H1128" stroke="#334155"/>
+  <text x="72" y="92" fill="#94a3b8" font-family="monospace" font-size="20">&gt; building practical backend systems</text>
+  <text x="72" y="145" fill="#f8fafc" font-family="Arial, sans-serif" font-size="42" font-weight="700">Muhammed Abdo Reda</text>
+  <text x="72" y="178" fill="url(#accent)" font-family="Arial, sans-serif" font-size="22">Computer Science Student · Backend Development</text>
+  <text x="1035" y="145" fill="#e2e8f0" font-family="monospace" font-size="72" text-anchor="middle">{ }</text>
+</svg>

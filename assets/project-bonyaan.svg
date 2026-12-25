@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 170" role="img">
+  <rect width="580" height="170" rx="18" fill="#111827" stroke="#a78bfa"/>
+  <text x="28" y="52" fill="#f8fafc" font-family="Arial, sans-serif" font-size="27" font-weight="700">Bonyaan</text>
+  <text x="28" y="83" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="16">Construction management platform</text>
+  <text x="28" y="120" fill="#c4b5fd" font-family="monospace" font-size="14">PHP · Laravel · Bootstrap · MySQL</text>
+  <text x="28" y="145" fill="#94a3b8" font-family="monospace" font-size="13">CRM · client portal · estimator · dashboard</text>
+</svg>

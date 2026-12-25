@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" role="img">
+  <rect width="1200" height="170" rx="18" fill="#0f172a"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <circle cx="150" cy="70" r="42" fill="#172554" stroke="#38bdf8"/><text x="150" y="77" fill="#e0f2fe" font-size="26">API</text><text x="150" y="137" fill="#cbd5e1" font-size="16">REST APIs</text>
+    <circle cx="390" cy="70" r="42" fill="#172554" stroke="#a78bfa"/><text x="390" y="77" fill="#ede9fe" font-size="26">DB</text><text x="390" y="137" fill="#cbd5e1" font-size="16">Database Design</text>
+    <circle cx="630" cy="70" r="42" fill="#172554" stroke="#38bdf8"/><text x="630" y="77" fill="#e0f2fe" font-size="26">AU</text><text x="630" y="137" fill="#cbd5e1" font-size="16">Auth &amp; Access</text>
+    <circle cx="870" cy="70" r="42" fill="#172554" stroke="#a78bfa"/><text x="870" y="77" fill="#ede9fe" font-size="26">PHP</text><text x="870" y="137" fill="#cbd5e1" font-size="16">Laravel Apps</text>
+    <circle cx="1110" cy="70" r="42" fill="#172554" stroke="#38bdf8"/><text x="1110" y="77" fill="#e0f2fe" font-size="26">Git</text><text x="1110" y="137" fill="#cbd5e1" font-size="16">Team Workflow</text>
+  </g>
+</svg>
