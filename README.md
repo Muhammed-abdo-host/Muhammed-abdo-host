@@ -1,7 +1,7 @@
 # Muhammed Abdo Reda
 
 <p align="center">
-  <img src="assets/hero.svg" alt="Muhammed Abdo Reda - Backend Developer" width="100%" />
+  <img src="assets/hero-animated.svg" alt="Muhammed Abdo Reda - Backend Developer" width="100%" />
 </p>
 
 <p align="center">
